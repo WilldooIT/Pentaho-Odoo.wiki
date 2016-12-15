@@ -8,7 +8,7 @@ Don't forget to look at [Old Wiki](https://github.com/WilldooIT/Pentaho-reports-
 
 * [Thoughts and Feedback](https://github.com/WilldooIT/Pentaho-Odoo/wiki/Thoughts-and-Feedback)
 
-# Useful Old Links
+# Useful Old Links:
 
 * [Some Notes about Dates and Datetimes](https://github.com/WilldooIT/Pentaho-reports-for-OpenERP/wiki/Some-Notes-about-Dates-and-Datetimes)
 
