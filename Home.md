@@ -14,8 +14,6 @@ Don't forget to look at [Old Wiki](https://github.com/WilldooIT/Pentaho-reports-
 
 * [Parameter Set Selection Functions](https://github.com/WilldooIT/Pentaho-reports-for-OpenERP/wiki/Parameter-Set-Selection-Functions)
 
-* [Thoughts and Feedback - Old](https://github.com/WilldooIT/Pentaho-reports-for-OpenERP/wiki/Thoughts-and-Feedback)
-
 * [SQL and Displaying Images](https://github.com/WilldooIT/Pentaho-reports-for-OpenERP/wiki/Displaying-images-for-SQL-Reports)
 
 * [Getting a fixed footer in V5 of the report renderer](https://github.com/WilldooIT/Pentaho-reports-for-OpenERP/wiki/How-to-get-the-fixed-footer-effect-in-V5-reports)
