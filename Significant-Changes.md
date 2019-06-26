@@ -1,3 +1,7 @@
+### Version 11 (July 2019)
+
+Repository of source moved.  All auxiliary modules updated.  Support of Object reports dropped.  Rebuild and retest war file for Pentaho 8.3.
+
 ### Prepare for Version 10 (December 2016)
 
 New branch created for Version 10.  Repository renamed for Odoo instead of OpenERP, and company changed from WillowIT to WilldooIT.
